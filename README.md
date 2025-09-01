@@ -1,11 +1,11 @@
-# 📱 Automated Shorts & Reels Publisher (n8n Workflow)
+#  Automated Shorts & Reels Publisher (n8n Workflow)
 
 This project is an **automation workflow built in n8n** that manages the scheduling, posting, and logging of **YouTube Shorts, Instagram Reels, Facebook Posts, and LinkedIn Updates**.  
 It enables **hands-free content distribution** from a central Google Sheet.
 
 ---
 
-## 🚀 Features
+##  Features
 - **Scheduled Posting** – Runs automatically at **9 AM** and **7 PM** daily.  
 - **Multi-Platform Support** – YouTube Shorts, Instagram Reels, Facebook Posts, LinkedIn Updates.  
 - **Centralized Content Management** – Source videos and captions from **Google Sheets**.  
@@ -80,6 +80,6 @@ It enables **hands-free content distribution** from a central Google Sheet.
 
 ---
 
-## 📸 Workflow Diagram
+##  Workflow Diagram
 <img width="997" height="584" alt="image" src="https://github.com/user-attachments/assets/f46aa605-a1b9-43cd-ab3b-bc8dc2a101ac" />
 
